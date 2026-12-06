@@ -52,13 +52,13 @@
 
 | 領域 | 技術 |
 | --- | --- |
-| フロントエンド | Next.js 16（App Router）、React 19、TypeScript、Tailwind CSS 4、shadcn/ui |
-| API | Next.js Route Handlers、Zod |
-| 認証 | Supabase Auth（メール／パスワード、Google OAuth） |
-| データベース | PostgreSQL、Prisma 7 |
-| 英文生成 | OpenAI API |
-| 問い合わせ通知 | Resend |
-| ホスティング | Vercel |
+| フロントエンド | ![Next.js 16 (App Router)](https://img.shields.io/badge/Next.js%2016%20%28App%20Router%29-25282d?style=flat) ![React 19](https://img.shields.io/badge/React%2019-18566b?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-245d99?style=flat) ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS%204-12657a?style=flat) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-343943?style=flat) |
+| API | ![Next.js Route Handlers](https://img.shields.io/badge/Next.js%20Route%20Handlers-25282d?style=flat) ![Zod](https://img.shields.io/badge/Zod-29497d?style=flat) |
+| 認証 | ![Supabase Auth](https://img.shields.io/badge/Supabase%20Auth-226244?style=flat) ![Google OAuth](https://img.shields.io/badge/Google%20OAuth-30598a?style=flat) ![メール／パスワード](https://img.shields.io/badge/%E3%83%A1%E3%83%BC%E3%83%AB%EF%BC%8F%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89-39414a?style=flat) |
+| データベース | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat) ![Prisma 7](https://img.shields.io/badge/Prisma%207-2d3748?style=flat) |
+| 英文生成 | ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-39414a?style=flat) |
+| 問い合わせ通知 | ![Resend](https://img.shields.io/badge/Resend-25282d?style=flat) |
+| ホスティング | ![Vercel](https://img.shields.io/badge/Vercel-25282d?style=flat) |
 
 ## ER図
 
